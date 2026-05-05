@@ -1,0 +1,10 @@
+version: 0.1.0
+description: display driver for ssd1306 OLED 64x128 panel
+targets:
+  - esp32
+license: MIT
+tags:
+  - display
+
+dependencies:
+  espressif/i2c_bus: '*'
